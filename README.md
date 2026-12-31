@@ -40,3 +40,9 @@ Before operational use, validate against local gauge and inundation records, inc
 ## Author
 
 Romina Shokouhyniaky
+
+## Copyright
+
+Copyright © 2026 Romina Shokouhyniaky. All rights reserved.
+
+[Scope and third-party materials](COPYRIGHT.md)
