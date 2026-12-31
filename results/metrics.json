@@ -1,0 +1,28 @@
+{
+  "persistence": {
+    "mae": 635.796197327852,
+    "hits": 54,
+    "false_alarms": 127,
+    "misses": 127,
+    "precision": 0.2983425414364641,
+    "recall": 0.2983425414364641
+  },
+  "ridge": {
+    "mae": 456.7048739822067,
+    "hits": 18,
+    "false_alarms": 26,
+    "misses": 163,
+    "precision": 0.4090909090909091,
+    "recall": 0.09944751381215469
+  },
+  "logistic": {
+    "mae": null,
+    "hits": 152,
+    "false_alarms": 809,
+    "misses": 29,
+    "precision": 0.15816857440166493,
+    "recall": 0.8397790055248618
+  },
+  "threshold": 2469.5839999999957,
+  "test_days": 2919
+}
