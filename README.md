@@ -36,3 +36,7 @@ Contains modified Copernicus Emergency Management Service [GloFAS](https://www.g
 The closest cell to the Ahvaz reference point averaged just 0.38 m³/s. A neighboring chain of cells showed consistent main-channel flows. We selected 31.375° N, 48.675° E (mean 672 m³/s) using the full grid history. This location is an approximation. The modeled peak of 31,260 m³/s in March 2019 requires independent verification. Reanalysis may be released with a delay, so real-time lead time is unverified.
 
 Before operational use, validate against local gauge and inundation records, incorporate rainfall forecasts and reservoir releases, and test event-level warning performance on independent years.
+
+## Author
+
+Romina Shokouhyniaky
